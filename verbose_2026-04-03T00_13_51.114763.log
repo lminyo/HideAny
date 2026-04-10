@@ -1,0 +1,562 @@
+----part 1 start----
+[ 1970-01-18T22:01:40.826        0:  1121:  1121 F/libc            ] Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 1121 (init), pid 1121 (init)
+[ 1970-01-18T22:01:40.836        0:  1121:  1121 F/libc            ] Crash due to signal: crash_dump helper failed to exec, or was killed
+[ 1970-01-18T22:01:42.797        0:  1664:  1664 I/KernelSU        ] ksud::cli: command: PostFsData
+[ 1970-01-18T22:01:42.801        0:  1664:  1664 I/KernelSU        ] ksud::utils: safemode: false
+[ 1970-01-18T22:01:42.801        0:  1664:  1664 I/KernelSU        ] ksud::utils: kernel_safemode: false
+[ 1970-01-18T22:01:42.801        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/post-fs-data.d not exists, skip
+[ 1970-01-18T22:01:42.825        0:  1664:  1664 W/KernelSU        ] ksud::init_event: handle updated modules failed: No such file or directory (os error 2)
+[ 1970-01-18T22:01:42.836        0:  1664:  1664 I/KernelSU        ] ksud::module: load policy: /data/adb/modules/zygisk_lsposed/sepolicy.rule
+[ 1970-01-18T22:01:42.855        0:  1664:  1664 I/KernelSU        ] ksud::module: load policy: /data/adb/modules/zygisksu/sepolicy.rule
+[ 1970-01-18T22:01:42.870        0:  1664:  1664 W/KernelSU        ] ksud::sepolicy: apply sepolicy batch partially succeeded: 19/21
+[ 1970-01-18T22:01:42.870        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 1970-01-18T22:01:42.870        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 1970-01-18T22:01:42.870        0:  1664:  1664 I/KernelSU        ] ksud::module: load policy: /data/adb/modules/tricky_store/sepolicy.rule
+[ 1970-01-18T22:01:42.883        0:  1664:  1664 I/KernelSU        ] ksud::profile: profile sepolicy dir not exists.
+[ 1970-01-18T22:01:42.883        0:  1664:  1664 I/KernelSU        ] ksud::utils: safemode: false
+[ 1970-01-18T22:01:42.883        0:  1664:  1664 I/KernelSU        ] ksud::utils: kernel_safemode: false
+[ 1970-01-18T22:01:42.883        0:  1664:  1664 I/KernelSU        ] ksud::feature: Initializing features from config...
+[ 1970-01-18T22:01:42.883        0:  1664:  1664 I/KernelSU        ] ksud::feature: Feature config not found, using defaults
+[ 1970-01-18T22:01:42.883        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 1970-01-18T22:01:42.884        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 1970-01-18T22:01:42.884        0:  1664:  1664 I/KernelSU        ] ksud::feature: No features to apply, skipping initialization
+[ 1970-01-18T22:01:42.886        0:  1664:  1664 I/KernelSU        ] ksud::module: exec /data/adb/modules/zygisk_lsposed/post-fs-data.sh
+[ 1970-01-18T22:01:42.889        0:  1664:  1664 I/KernelSU        ] ksud::module: exec /data/adb/modules/zygisksu/post-fs-data.sh
+[ 1970-01-18T22:01:42.895        0:  1681:  1681 I/zn-daemon64     ] Zygisk Next Daemon 1.3.2-688-2c60cdd-release
+[ 1970-01-18T22:01:42.895        0:  1681:  1681 I/zn-daemon64     ] Kernel: 6.12.38-android16-5-g8c67d4274c0a-ab14275539-4k aarch64
+[ 1970-01-18T22:01:42.897        0:  1682:  1682 I/LSPosed         ] starting lspd 
+[ 1970-01-18T22:01:42.900        0:  1685:  1685 I/LSPosed         ] started lspd 1684
+[ 1970-01-18T22:01:42.907        0:  1681:  1681 I/zn-daemon64     ] ** write prop
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** preparing payload ...
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** payload prepared
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** attaching init ...
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** init attached
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** loading payload ...
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] libpayload base: 7f88a05000
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** payload loaded
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** setting up payload ...
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** payload has been setup
+[ 1970-01-18T22:01:42.939        0:  1681:  1681 I/zn-daemon64     ] ** inline hook prepare ...
+[ 1970-01-18T22:01:42.940        0:  1681:  1681 I/zn-daemon64     ] ** hooking execve
+[ 1970-01-18T22:01:42.940        0:  1681:  1681 I/zn-daemon64     ] *** prepare trampoline
+[ 1970-01-18T22:01:42.941        0:  1681:  1681 I/zn-daemon64     ] ** inline hook commit
+[ 1970-01-18T22:01:42.941        0:  1681:  1681 I/zn-daemon64     ] execve hook installed
+[ 1970-01-18T22:01:42.941        0:  1681:  1681 I/zn-daemon64     ] ** hooking wait4
+[ 1970-01-18T22:01:42.941        0:  1681:  1681 I/zn-daemon64     ] *** prepare trampoline
+[ 1970-01-18T22:01:42.942        0:  1681:  1681 I/zn-daemon64     ] ** inline hook commit
+[ 1970-01-18T22:01:42.942        0:  1681:  1681 I/zn-daemon64     ] wait4 hook installed
+[ 1970-01-18T22:01:42.942        0:  1681:  1681 I/zn-daemon64     ] inject success!
+[ 1970-01-18T22:01:42.942        0:  1681:  1681 I/zn-daemon64     ] ** do cleanup
+[ 1970-01-18T22:01:42.942        0:  1681:  1681 I/zn-daemon64     ] ** do restore
+[ 1970-01-18T22:01:42.942        0:  1681:  1681 I/zn-daemon64     ] loading 64bit zygisk modules
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loaded 64bit zygisk module zygisk_lsposed
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loaded 1 64bit zygisk module(s)
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loading 32bit zygisk modules
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loaded 32bit zygisk module zygisk_lsposed
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loaded 1 32bit zygisk module(s)
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loading zn modules
+[ 1970-01-18T22:01:42.943        0:  1681:  1681 I/zn-daemon64     ] loaded 0 zn modules
+[ 1970-01-18T22:01:42.943        0:  1690:  1690 I/zn-daemon64     ] ** daemon launched
+[ 1970-01-18T22:01:42.943        0:  1690:  1690 I/zn-daemon64     ] ** stop klog
+[ 1970-01-18T22:01:42.944        0:  1690:  1690 I/zn-daemon64     ] ** denylist policy: 0
+[ 1970-01-18T22:01:42.945        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 1970-01-18T22:01:42.945        0:  1664:  1664 I/KernelSU        ] ksud::module: exec /data/adb/modules/Automatic_brick_rescue/post-fs-data.sh
+[ 1970-01-18T22:01:42.945        0:  1690:  1690 I/zn-daemon64     ] ** denylist enforce mode: 2
+[ 1970-01-18T22:01:42.945        0:  1690:  1690 I/zn-daemon64     ] ** memory type: 0
+[ 1970-01-18T22:01:42.945        0:  1690:  1690 I/zn-daemon64     ] ** linker mode: 0
+[ 1970-01-18T22:01:42.945        0:  1690:  1690 I/zn-daemon64     ] ** write prop
+[ 1970-01-18T22:01:42.953        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 1970-01-18T22:01:42.953        0:  1664:  1664 I/KernelSU        ] ksud::module: exec /data/adb/modules/reqable-magisk/post-fs-data.sh
+[ 1970-01-18T22:01:43.027        0:  1664:  1664 I/KernelSU        ] ksud::module: exec /data/adb/modules/TA_enhanced/post-fs-data.sh
+[ 1970-01-18T22:01:43.035        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 1970-01-18T22:01:43.035        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 1970-01-18T22:01:43.036        0:  1664:  1664 I/KernelSU        ] ksud::utils: safemode: false
+[ 1970-01-18T22:01:43.036        0:  1664:  1664 I/KernelSU        ] ksud::utils: kernel_safemode: false
+[ 1970-01-18T22:01:43.036        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/post-mount.d not exists, skip
+[ 1970-01-18T22:01:43.037        0:  1664:  1664 I/KernelSU        ] ksud::module: exec /data/adb/modules/zygisk_lsposed/post-mount.sh
+[ 1970-01-18T22:01:43.038        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 1970-01-18T22:01:43.038        0:  1664:  1664 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 1970-01-18T22:01:43.046        0:  1743:  1743 I/LSPosed         ] starting lspd 
+[ 1970-01-18T22:01:43.050        0:  1745:  1745 I/LSPosed         ] started lspd 1744
+[ 1970-01-18T22:01:43.089        0:  1744:  1744 E/libEGL          ] No entry found in platform lookup table for eglSurfaceAttribMTK
+[ 1970-01-18T22:01:43.090        0:  1744:  1744 D/ExtensionsLoader ] createInstance(64bit) : createExtendedFactory
+[ 1970-01-18T22:01:43.090        0:  1744:  1744 D/ExtensionsLoader ] Opened libguiextimpl.so
+[ 1970-01-18T22:01:43.134        0:  1744:  1744 D/OplusUtils      ] OplusUtils [84]: 
+[ 1970-01-18T22:01:43.141        0:  1744:  1744 E/app_process     ] createInstance(64bit) : createExtendedFactory
+[ 1970-01-18T22:01:43.142        0:  1744:  1744 E/app_process     ] createInstance(64bit) : createExtendedFactory
+[ 1970-01-18T22:01:43.142        0:  1744:  1744 E/app_process     ] Opened libinputextensionsimpl.so
+[ 1970-01-18T22:01:43.142        0:  1744:  1744 E/app_process     ] Opened libinputextensionsimpl.so
+[ 1970-01-18T22:01:43.143        0:  1744:  1744 D/AndroidRuntime  ] >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+[ 1970-01-18T22:01:43.147        0:  1744:  1744 I/AndroidRuntime  ] Using default boot image
+[ 1970-01-18T22:01:43.147        0:  1744:  1744 I/AndroidRuntime  ] Leaving lock profiling enabled
+[ 1970-01-18T22:01:43.149        0:  1744:  1744 I/app_process     ] Using CollectorTypeCMC GC.
+[ 1970-01-18T22:01:43.152        0:  1744:  1744 I/app_process     ] isSwordfishLaunchAppEnabled_ 1 isSwordfishInstallAppEnabled_ 1
+[ 2026-04-03T00:13:50.970        0:  1744:  1744 I/app_process     ] isSwordfishLaunchAppEnabled_ 1 isSwordfishInstallAppEnabled_ 1
+[ 2026-04-03T00:13:50.970        0:  1744:  1744 D/nativeloader    ] InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+[ 2026-04-03T00:13:50.992        0:  1744:  1744 D/nativeloader    ] Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+[ 2026-04-03T00:13:50.995        0:  1744:  1744 D/app_process     ] u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/9/icu") succeeded. 
+[ 2026-04-03T00:13:50.996        0:  1744:  1744 D/app_process     ] I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt76l.dat
+[ 2026-04-03T00:13:50.999        0:  1744:  1744 D/nativeloader    ] Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+[ 2026-04-03T00:13:51.002        0:  1744:  1744 D/nativeloader    ] Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+[ 2026-04-03T00:13:51.035        0:  1744:  1744 D/ExtLoader       ] DEFAULT_DEBUG_DUMMY=false, DEFAULT_DEBUG_CREATE=false
+[ 2026-04-03T00:13:51.075        0:  1744:  1744 D/nativeloader    ] Load libonetrace_jni.so using system ns (caller=/system/framework/oplus-framework.jar): ok
+[ 2026-04-03T00:13:51.076        0:  1744:  1744 D/OplusTrace      ] register_android_os_OplusTrace
+[ 2026-04-03T00:13:51.087        0:  1744:  1744 D/nativeloader    ] Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+[ 2026-04-03T00:13:51.087        0:  1744:  1744 D/AndroidRuntime  ] Calling main entry org.lsposed.lspd.Main
+[ 2026-04-03T00:13:51.098        0:  1744:  1744 I/LSPosedService  ] starting server...
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 I/LSPosedService  ] version 1.9.2-it (7467)
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] InitApexLibraries:
+  com_android_art: libnativehelper.so
+  com_android_i18n: libicui18n.so:libicuuc.so:libicu.so
+  com_android_neuralnetworks: libneuralnetworks.so
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] InitDefaultPublicLibraries for_preload=0: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libclang_rt.hwasan-aarch64-android.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] Configuring clns-1 for other apk . target_sdk_version=0, uses_libraries=ALL, library_path=/system/lib64:/system_ext/lib64, permitted_path=/data:/mnt/expand
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] InitExtendedPublicLibraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libsuperNight.oplus.so:libAPSClient-cmd-jni-extension.oplus.so:libsatellite_audio_jni.oplus.so:libortc_so.oplus.so:libsoundtouch.oplus.so:libsoundtouch_jni.oplus.so:libOplusStringJNI-extension.oplus.so:libsatellite_ostx_jni.oplus.so:libapssuspend-jni.oplus.so:libupdateprof.qti.so:libthermalclient.qti.so:libqape.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] Extending system_exposed_libraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libsuperNight.oplus.so:libAPSClient-cmd-jni-extension.oplus.so:libsatellite_audio_jni.oplus.so:libortc_so.oplus.so:libsoundtouch.oplus.so:libsoundtouch_jni.oplus.so:libOplusStringJNI-extension.oplus.so:libsatellite_ostx_jni.oplus.so:libapssuspend-jni.oplus.so:libupdateprof.qti.so:libthermalclient.qti.so:libqape.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] InitVendorPublicLibraries: libqti-perfd-client.so:libadsprpc.so:libcdsprpc.so:libsdsprpc.so:libfastcvopt.so:libOpenCL.so:libAncFilter.so:libarcsoft_scbokeh_video.so:libaiboost.so:libaiboost_llm.so
+[ 2026-04-03T00:13:51.111        0:  1744:  1744 D/nativeloader    ] InitProductPublicLibraries: 
+[ 2026-04-03T00:13:51.113        0:  1744:  1744 D/nativeloader    ] Load /data/adb/modules/zygisk_lsposed/daemon.apk!/lib/arm64-v8a/libdaemon.so using isolated ns clns-1 (caller=/data/adb/modules/zygisk_lsposed/daemon.apk): ok
+[ 2026-04-03T00:13:51.114        0:  1744:  1887 I/LSPosedLogcat   ] start running
+[ 2026-04-03T00:13:51.114        0:  1744:  1887 I/LSPosedLogcat   ] New log file: /data/adb/lspd/log/verbose_2026-04-03T00:13:51.114763.log
+[ 2026-04-03T00:13:51.115        0:  1744:  1887 I/LSPosedLogcat   ] New log file: /data/adb/lspd/log/modules_2026-04-03T00:13:51.114988.log
+[ 2026-04-03T00:13:51.128        0:  1744:  1889 D/nativeloader    ] Load libjavacrypto.so using APEX ns com_android_conscrypt for caller /apex/com.android.conscrypt/javalib/conscrypt.jar: ok
+[ 2026-04-03T00:13:51.130        0:  1744:  1744 W/SQLiteCompatibilityWalFlags ] Cannot read global setting sqlite_compatibility_wal_flags - Application state not available
+[ 2026-04-03T00:13:51.146        0:  1744:  1744 I/PackagePartitionsExtImpl ]  non overlaied app dir /my_product/non_overlay, partitionName my_product
+[ 2026-04-03T00:13:51.146        0:  1744:  1744 I/PackagePartitionsExtImpl ]  non overlaied app dir /my_stock/non_overlay, partitionName my_stock
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 I/PackagePartitionsExtImpl ] my_company is not overlaid and scan as before
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 I/PackagePartitionsExtImpl ] my_carrier is not overlaid and scan as before
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 I/PackagePartitionsExtImpl ] my_bigball is not overlaid and scan as before
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 I/PackagePartitionsExtImpl ] my_product/cust/CN is not overlaid and scan as before
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 I/PackagePartitionsExtImpl ]  overlaidStatus value is 1
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 I/PackagePartitionsExtImpl ] custom partititions are overlaid;skip parse custom images
+[ 2026-04-03T00:13:51.147        0:  1744:  1744 W/OverlayConfig   ] Invalid partition_order.xml, partition_order.xml has 6 partitions, which is different from SYSTEM_PARTITIONS
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@GmsConfigOverlayCommonCN@GmsConfigOverlayCommonCN.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@GmsConfigOverlayNoSafetyCenter@GmsConfigOverlayNoSafetyCenter.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@OplusConfigOverlayComms@OplusConfigOverlayComms.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@FrameworksResCommon_Sys.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@framework_res_overlay.network.24855.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/vendor@overlay@FrameworksResTarget_Vendor.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/system_ext@overlay@framework_res_overlay_Network.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@android_framework_res_overlay.display.product.24851.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/product@overlay@aon.frameworkres.overlay.product.apk@idmap
+[ 2026-04-03T00:13:51.227        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add framework idmapPath: /data/resource-cache/system_ext@overlay@OplusFrameworkBluetoothResource.apk@idmap
+[ 2026-04-03T00:13:51.239        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add oplus idmapPath: /data/resource-cache/product@overlay@OplusFwkResOverlay@OplusFwkResOverlay.apk@idmap
+[ 2026-04-03T00:13:51.239        0:  1744:  1744 W/AssetManager    ] createSystemAssetsInZygoteLocked add oplus idmapPath: /data/resource-cache/product@overlay@oplus_framework_res_rro_oneplus.apk@idmap
+[ 2026-04-03T00:13:51.241        0:  1744:  1744 I/app_process     ] AssetManager2(0xb40000717daa0128) locale list changing from [] to [zh-CN]
+[ 2026-04-03T00:13:51.245        0:  1744:  1744 I/OneTrace        ] Mark active for pid=1744? true
+[ 2026-04-03T00:13:51.245        0:  1744:  1744 D/cutils-dev      ] otrace_set_tracing_enabled? true tag:0
+[ 2026-04-03T00:13:51.245        0:  1744:  1744 D/cutils-dev      ] properties changed in otrace_seq_number_changed!
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.nfc.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.admin.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.database.sqlite is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.providers.calendar is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.power.feature.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.performance.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.contextualsearch.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.ondeviceintelligence.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.projection.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.companion is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.controls.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.text.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.providers.contactkeys.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.intentresolver is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.companion.virtualdevice.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.uprobestats.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.net.thread.platform.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.view.contentprotection.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.dreams is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.graphics.surfaceflinger.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.hardware.input is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.sdk is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.input.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.tracing is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.biometrics is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.view.contentcapture.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.job is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.content.res is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.net.platform.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.aconfig.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.graphics.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.server.app is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.speech.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.stats is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.hardware.biometrics is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.car.feature is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.adpf is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.location.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.settingslib.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.managedprovisioning.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.assist.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.net is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.settingslib.widget.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.camera.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.hardware.libsensor.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.jank is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.providers.settings is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.multiuser is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.power.optimization is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.calllogbackup is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.graphics.libvulkan.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.appfunctions.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.smartspace.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.providers.contacts.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.shell.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.aaudio is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.hardware.radio is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] suspend_service.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.media.midi is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.libcore.readonly is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.settingslib.widget.selectorwithwidgetpreference.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.notification is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.systemui.shared is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.jank is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.wearable is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.audio is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.chooser is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.compat is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.alarm is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.apex.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.quickaccesswallet is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.usage is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.accessibility is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app.supervision.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.utils is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.chre.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.content.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.media.codec is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.os is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.nfc.nci.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.app is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.security.keystore2 is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.crashrecovery.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.tradeinmode.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.hardware.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.telecom.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.settingslib.media.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.policy is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.media.audiopolicy is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.egg.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.compat.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.security is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.autofill is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.example.android.aconfig.demo.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.view.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.companion.virtual.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.aconfig_new_storage is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.feature.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.systemui is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.power.batterysaver is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.widget.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.editing.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.codec.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.powerstats is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.graphics.egl.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.audioserver is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.deviceidle is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.nfc is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.permission.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.voice.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.content.pm is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.power.hint is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.os is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.service.dreams is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.graphics.libgui.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.hardware.usb.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.provider is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.job is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.foldables.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.telephony.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.webkit is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.credentials.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.display.feature.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.notification is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.oplus.framework.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.appwidget.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.frameworks.sensorservice.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.window.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.adaptiveauth is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.net.wifi.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.media.tv.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.usb.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.os.vibrator is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.hardware.devicestate.feature.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.usage is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.server is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.wm.shell is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.view.inputmethod is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.graphics.hwui.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.backup is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.internal.pm.pkg.component.flags is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.view.accessibility is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] android.media.audio is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.server.am is mapped to system
+[ 2026-04-03T00:13:51.260        0:  1744:  1744 I/AconfigPackage  ] com.android.media.playback.flags is mapped to system
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.settings.accessibility is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.settings.keyboard is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.settings.factory_reset is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.systemui.accessibility.accessibilitymenu is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.server.policy.feature.flags is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.settings.flags is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.settings.media_drm is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.launcher3 is mapped to system_ext
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.net.ct.flags is mapped to com.android.tethering
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.net.flags is mapped to com.android.tethering
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] android.net.vcn is mapped to com.android.tethering
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.nearby.flags is mapped to com.android.tethering
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] android.net.http is mapped to com.android.tethering
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.net.thread.flags is mapped to com.android.tethering
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.wifi.flags is mapped to com.android.wifi
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] android.media.swcodec.flags is mapped to com.android.media.swcodec
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.devicelock.flags is mapped to com.android.devicelock
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] android.provider.flags is mapped to com.android.configinfrastructure
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.system.virtualmachine.flags is mapped to com.android.virt
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.media.extractor.flags is mapped to com.android.media
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.media.mainline.flags is mapped to com.android.media
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.art.flags is mapped to com.android.art
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.libcore is mapped to com.android.art
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.uwb.flags is mapped to com.android.uwb
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.ranging.flags is mapped to com.android.uwb
+[ 2026-04-03T00:13:51.261        0:  1744:  1744 I/AconfigPackage  ] com.android.icu is mapped to com.android.i18n
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.appsearch.flags is mapped to com.android.appsearch
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] android.os.profiling is mapped to com.android.profiling
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.ipsec.flags is mapped to com.android.ipsec
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.adservices.flags is mapped to com.android.adservices
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.sdksandbox.flags is mapped to com.android.adservices
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.os.statsd.flags is mapped to com.android.os.statsd
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.healthfitness.flags is mapped to com.android.healthfitness
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.permission.flags is mapped to com.android.permission
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.permissioncontroller.flags is mapped to com.android.permission
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] android.graphics.pdf.flags is mapped to com.android.mediaprovider
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] com.android.providers.media.flags is mapped to com.android.mediaprovider
+[ 2026-04-03T00:13:51.262        0:  1744:  1744 I/AconfigPackage  ] android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+[ 2026-04-03T00:13:51.264        0:  1744:  1744 E/FeatureFlagsImplExport ] android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+[ 2026-04-03T00:13:51.266        0:  1744:  1744 E/OplusBaseFeatureConfigManager ] remote not published yet!!!
+java.lang.Throwable
+	at com.oplus.content.OplusBaseFeatureConfigManager.<init>(OplusBaseFeatureConfigManager.java:40)
+	at com.oplus.content.OplusBaseFeatureConfigManager.<init>(OplusBaseFeatureConfigManager.java:33)
+	at com.oplus.content.OplusFeatureConfigManager.<init>(OplusFeatureConfigManager.java:49)
+	at com.oplus.content.OplusFeatureConfigManager.getInstance(OplusFeatureConfigManager.java:82)
+	at android.view.viewcache.OplusViewCacheManager.<clinit>(OplusViewCacheManager.java:40)
+	at oplus.android.OplusFrameworkFactoryImpl.getOplusViewCacheManager(OplusFrameworkFactoryImpl.java:750)
+	at oplus.android.OplusFrameworkFactoryImpl.getFeature(OplusFrameworkFactoryImpl.java:432)
+	at android.common.OplusFeatureCache.getOrCreate(OplusFeatureCache.java:56)
+	at android.content.res.ViewCacheResExt.checkViewCacheThread(ViewCacheResExt.java:29)
+	at android.content.res.Resources.selectDefaultTheme(Resources.java:232)
+	at android.app.ContextImpl.getTheme(ContextImpl.java:516)
+	at android.content.ContextWrapper.getTheme(ContextWrapper.java:169)
+	at com.oplus.util.OplusContextUtil.isOplusStyle(OplusContextUtil.java:75)
+	at com.oplus.util.OplusContextUtil.isOplusOSStyle(OplusContextUtil.java:221)
+	at com.oplus.util.OplusFontUtils.initVariationFontVariable(OplusFontUtils.java:559)
+	at com.oplus.font.OplusFontManager.initVariationFontVariable(OplusFontManager.java:168)
+	at oplus.android.OplusCommonInjector.onCreateForApplication(OplusCommonInjector.java:78)
+	at android.app.ApplicationExtImpl.hookOnCreate(ApplicationExtImpl.java:29)
+	at android.app.Application.onCreate(Application.java:278)
+	at android.app.ActivityThread.initializeSystemThread(ActivityThread.java:9692)
+	at android.app.ActivityThread.attach(ActivityThread.java:9641)
+	at android.app.ActivityThread.systemMain(ActivityThread.java:9702)
+	at org.lsposed.lspd.Main.main(r8-map-id-eae531cef432cc1b47b8e2152e7637f9a04968ef1b42d3ef9c610ae6a9ba6c1b:528)
+	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:391)
+[ 2026-04-03T00:13:51.266        0:  1744:  1744 E/OplusFeatureConfigManager ] remote is still null
+[ 2026-04-03T00:13:51.274        0:  1744:  1744 E/OplusFeatureConfigManager ] hasFeatureIPC oplus.software.settings.preinflate_view_scene failed , pms not initialized.com.oplus.content.OplusFeatureCache$1.recompute:55 com.oplus.content.OplusFeatureCache$1.recompute:51 android.app.PropertyInvalidatedCache.query:1705 com.oplus.content.OplusFeatureCache.query:194 com.oplus.content.OplusFeatureConfigManager.hasFeature:132 android.view.viewcache.OplusViewCacheManager.<clinit>:41 
+[ 2026-04-03T00:13:51.274        0:  1744:  1744 E/OplusContextUtil ] java.lang.NullPointerException: Attempt to invoke virtual method 'android.content.pm.ApplicationInfo android.content.pm.PackageManager.getApplicationInfoAsUser(java.lang.String, int, int)' on a null object reference
+[ 2026-04-03T00:13:51.275        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/Roboto-Regular.ttf
+[ 2026-04-03T00:13:51.275        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/RobotoStatic-Regular.ttf
+[ 2026-04-03T00:13:51.275        0:  1744:  1744 I/SystemFonts     ] Loading font config from /system_ext/etc/fonts_base.xml
+[ 2026-04-03T00:13:51.277        0:  1690:  1741 I/zn-daemon64     ] ** new zygote process: 1910 /system/bin/app_process64 name=zygote
+[ 2026-04-03T00:13:51.277        0:  1913:  1913 I/zn-daemon64     ] ** run zygote-injector for 1910: 1913 ./bin/zygiskd64
+[ 2026-04-03T00:13:51.280        0:  1913:  1913 I/zn-injector64   ] injecting zygote 1910 (injector 1913)
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.304        0:  1744:  1744 I/Typeface        ] Preloading /system/fonts/SysSans-Hans-Regular.ttf
+[ 2026-04-03T00:13:51.305        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:51.341        0:  1690:  1692 I/zn-zygisk-loader64 ] [0,1910,1910]Zygisk library injected, version 1.3.2-688-2c60cdd-release
+[ 2026-04-03T00:13:51.342        0:  1690:  1692 I/zn-zygisk-loader64 ] [0,1910,1910]Start hooking
+[ 2026-04-03T00:13:51.378        0:  1690:  1912 I/zn-daemon64     ] ** new zygote process: 1971 /system/bin/app_process64 name=zygote_ocomp
+[ 2026-04-03T00:13:51.378        0:  1972:  1972 I/zn-daemon64     ] ** run zygote-injector for 1971: 1972 ./bin/zygiskd64
+[ 2026-04-03T00:13:51.381        0:  1972:  1972 I/zn-injector64   ] injecting zygote 1971 (injector 1972)
+[ 2026-04-03T00:13:51.381        0:  1690:  1975 I/zn-daemon64     ] ** new zygote process: 1974 /system/bin/app_process32 name=zygote_secondary
+[ 2026-04-03T00:13:51.381        0:  1977:  1977 I/zn-daemon64     ] ** run zygote-injector for 1974: 1977 ./bin/zygiskd32
+[ 2026-04-03T00:13:51.430        0:  1977:  1977 I/zn-injector32   ] injecting zygote 1974 (injector 1977)
+[ 2026-04-03T00:13:51.437        0:  1690:  1692 I/zn-zygisk-loader64 ] [0,1971,1971]Zygisk library injected, version 1.3.2-688-2c60cdd-release
+[ 2026-04-03T00:13:51.437        0:  1690:  1692 I/zn-zygisk-loader64 ] [0,1971,1971]Start hooking
+[ 2026-04-03T00:13:51.462        0:  1913:  1913 I/zn-injector64   ] inject zygote 1910 succeed
+[ 2026-04-03T00:13:51.462        0:  1690:  1741 I/zn-daemon64     ] ** inject success for 1910
+[ 2026-04-03T00:13:51.462        0:  1690:  1741 I/zn-daemon64     ] ** write prop
+[ 2026-04-03T00:13:51.563        0:  1972:  1972 I/zn-injector64   ] inject zygote 1971 succeed
+[ 2026-04-03T00:13:51.563        0:  1690:  1912 I/zn-daemon64     ] ** inject success for 1971
+[ 2026-04-03T00:13:51.563        0:  1690:  1912 I/zn-daemon64     ] ** write prop
+[ 2026-04-03T00:13:52.100        0:  1690:  1692 I/zn-zygisk-loader64 ] [0,1971,1971]mntbuf cleaned
+[ 2026-04-03T00:13:52.106        0:  1690:  1912 I/zn-daemon64     ] nscleaner for zygote_ocomp started
+[ 2026-04-03T00:13:52.307        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:52.543        0:  3303:  3303 I/KernelSU        ] ksud::cli: command: Services
+[ 2026-04-03T00:13:52.544        0:  3303:  3303 I/KernelSU        ] ksud::init_event: on_services triggered!
+[ 2026-04-03T00:13:52.544        0:  3303:  3303 I/KernelSU        ] ksud::utils: safemode: false
+[ 2026-04-03T00:13:52.544        0:  3303:  3303 I/KernelSU        ] ksud::utils: kernel_safemode: false
+[ 2026-04-03T00:13:52.545        0:  3303:  3303 I/KernelSU        ] ksud::module: exec /data/adb/service.d/.zn_cleanup.sh
+[ 2026-04-03T00:13:52.547        0:  3303:  3303 I/KernelSU        ] ksud::module: exec /data/adb/modules/zygisksu/service.sh
+[ 2026-04-03T00:13:52.550        0:  3303:  3303 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 2026-04-03T00:13:52.550        0:  3303:  3303 I/KernelSU        ] ksud::module: exec /data/adb/modules/Automatic_brick_rescue/service.sh
+[ 2026-04-03T00:13:52.555        0:  3303:  3303 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 2026-04-03T00:13:52.555        0:  3303:  3303 I/KernelSU        ] ksud::module: exec /data/adb/modules/tricky_store/service.sh
+[ 2026-04-03T00:13:52.557        0:  3303:  3303 I/KernelSU        ] ksud::module: exec /data/adb/modules/better_app_config/service.sh
+[ 2026-04-03T00:13:52.561        0:  3303:  3303 I/KernelSU        ] ksud::module: exec /data/adb/modules/TA_enhanced/service.sh
+[ 2026-04-03T00:13:52.679        0:  1690:  1978 E/zn-daemon64     ] write failed with 32
+[ 2026-04-03T00:13:52.679        0:  1690:  1978 E/zn-daemon64     ] error occurred while handling connection of action=(0) NewInitProcess uid=0 pid=3414 sctx=u:r:init:s0
+[ 2026-04-03T00:13:52.794        0:  1690:  1692 I/zn-zygisk-loader32 ] [0,1974,1974]Zygisk library injected, version 1.3.2-688-2c60cdd-release, tango=true
+[ 2026-04-03T00:13:52.794        0:  1690:  1692 I/zn-zygisk-loader32 ] [0,1974,1974]Start hooking
+[ 2026-04-03T00:13:53.051        0:  1690:  1692 I/zn-zygisk-loader64 ] [0,1910,1910]mntbuf cleaned
+[ 2026-04-03T00:13:53.054        0:  1690:  1912 I/zn-daemon64     ] nscleaner for zygote started
+[ 2026-04-03T00:13:53.190        0:  3848:  3848 I/zn-zygisk-companion64 ] spawning companion for zygisk_lsposed
+[ 2026-04-03T00:13:53.192        0:  1744:  1889 I/LSPosedService  ] LSPSystemServerService: starting new bridge
+[ 2026-04-03T00:13:53.216        0:  1977:  1977 I/zn-injector32   ] inject zygote 1974 succeed
+[ 2026-04-03T00:13:53.219        0:  1690:  1975 I/zn-daemon64     ] ** inject success for 1974
+[ 2026-04-03T00:13:53.219        0:  1690:  1975 I/zn-daemon64     ] ** write prop
+[ 2026-04-03T00:13:53.307        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:53.879        0:  1744:  3888 I/app_process     ] AssetManager2(0xb40000717daa0a28) locale list changing from [] to [zh-CN]
+[ 2026-04-03T00:13:53.885        0:  1744:  3888 I/app_process     ] AssetManager2(0xb4000070a7d81328) locale list changing from [] to [zh-CN]
+[ 2026-04-03T00:13:54.307        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:55.309        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:56.309        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:57.309        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:58.014     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:13:58 (HMA-XposedEntry) Hook entry
+[ 2026-04-03T00:13:58.281        0:  1690:  1692 I/zn-zygisk-loader32 ] [0,1974,1974]mntbuf cleaned
+[ 2026-04-03T00:13:58.284        0:  1690:  1975 I/zn-daemon64     ] nscleaner for zygote_secondary started
+[ 2026-04-03T00:13:58.310        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:59.310        0:  1744:  1744 I/LSPosedService  ] service package is not started, wait 1s.
+[ 2026-04-03T00:13:59.599     1000:  3838:  4698 I/LSPosed-Bridge  ] [  DEBUG] 04-03 00:13:59 (HMA-XposedEntry) Got pms: com.android.server.pm.PackageManagerService$IPackageManagerImpl@7002500
+[ 2026-04-03T00:14:00.492        0:  1744:  1744 I/LSPosed         ] mount dex2oat /apex/com.android.art/bin/dex2oat64
+[ 2026-04-03T00:14:00.493        0:  1744:  1744 I/LSPosed         ] mount dex2oat /apex/com.android.art/bin/dex2oat32
+[ 2026-04-03T00:14:00.498        0:  1744:  1744 I/app_process     ] AssetManager2(0xb4000070a7ddc028) locale list changing from [] to [zh-CN]
+[ 2026-04-03T00:14:00.500     1000:  3838:  4585 I/LSPosedBridge   ] binder received
+[ 2026-04-03T00:14:00.500        0:  1744:  1744 I/LSPosedService  ] sent service to bridge
+[ 2026-04-03T00:14:00.601     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-UserService) Initialize HMAService - Version 99
+[ 2026-04-03T00:14:00.605     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-Service) Data dir: /data/misc/hide_my_applist_cvqdvebgaenkuuvh
+[ 2026-04-03T00:14:00.622     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-Service) Config loaded
+[ 2026-04-03T00:14:00.624     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (PmsHookTarget34) Load hook
+[ 2026-04-03T00:14:00.628     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (ActivityStarterHook) Load hook
+[ 2026-04-03T00:14:00.629     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (PlatformCompatHook) Load hook
+[ 2026-04-03T00:14:00.629     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (PlatformCompatHook) App data isolation enabled: true
+[ 2026-04-03T00:14:00.630     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-Service) Hooks installed
+[ 2026-04-03T00:14:00.630     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-Service) HMA service initialized
+[ 2026-04-03T00:14:00.648     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-UserService) Register observer
+[ 2026-04-03T00:14:00.648     1000:  3838:  4698 I/LSPosed-Bridge  ] [   INFO] 04-03 00:14:00 (HMA-XposedEntry) User service started
+[ 2026-04-03T00:14:01.603        0:  1744:  3888 I/LSPosedService  ] manager is not installed
+[ 2026-04-03T00:14:01.604        0:  1744:  1879 I/LSPosedService  ] manager is not installed
+[ 2026-04-03T00:14:01.604        0:  1744:  1899 I/LSPosedService  ] manager is not installed
+[ 2026-04-03T00:14:01.606     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Read pref for com.oplus.appplatform: false
+[ 2026-04-03T00:14:01.616     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Successfully registered receiver in com.oplus.appplatform
+[ 2026-04-03T00:14:01.617     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Read pref for com.android.providers.settings: false
+[ 2026-04-03T00:14:01.618     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Read pref for com.android.server.telecom: false
+[ 2026-04-03T00:14:01.619     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Read pref for com.oplus.athena: false
+[ 2026-04-03T00:14:04.697        0:  7029:  7029 I/KernelSU        ] ksud::cli: command: BootCompleted
+[ 2026-04-03T00:14:04.719        0:  7029:  7029 I/KernelSU        ] ksud::init_event: on_boot_completed triggered!
+[ 2026-04-03T00:14:04.719        0:  7029:  7029 I/KernelSU        ] ksud::utils: safemode: false
+[ 2026-04-03T00:14:04.719        0:  7029:  7029 I/KernelSU        ] ksud::utils: kernel_safemode: false
+[ 2026-04-03T00:14:04.719        0:  7029:  7029 I/KernelSU        ] ksud::module: /data/adb/boot-completed.d not exists, skip
+[ 2026-04-03T00:14:04.721        0:  7029:  7029 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 2026-04-03T00:14:04.721        0:  7029:  7029 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 2026-04-03T00:14:04.790        0:  7056:  7056 F/libc            ] Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 7056 (init), pid 7056 (init)
+[ 2026-04-03T00:14:04.818        0:  7056:  7056 F/libc            ] Crash due to signal: crash_dump helper failed to exec, or was killed
+[ 2026-04-03T00:14:05.332        0:  1744:  1865 I/app_process     ] Background concurrent mark compact GC freed 10MB AllocSpace bytes, 40(1744KB) LOS objects, 75% free,23MB(M:10MB,L:12MB)/93MB, paused 272us,1.086ms total 143.238ms
+[ 2026-04-03T00:14:06.192        0:  1744:  1865 I/app_process     ] Background concurrent mark compact GC freed 95MB AllocSpace bytes, 605(96MB) LOS objects, 73% free,34MB(M:16MB,L:17MB)/130MB, paused 9.981ms,653us total 740.695ms
+[ 2026-04-03T00:14:09.793    10425:  9962:  9962 I/LSPosed         ] New modules detected, hook preferences
+[ 2026-04-03T00:14:11.606        0: 11397: 11397 I/KernelSU        ] ksud::cli: command: Module { command: Config { command: Set { key: "override.description", value: Some("⚡ 100 个应用 | 🔑 Yurikey | 🛡\u{fe0f} 2026-03-01 | 🔒 VBHash"), stdin: false, temp: false } } }
+[ 2026-04-03T00:14:15.740    10383: 12926: 12926 I/KernelSU        ] ksud::cli: command: Debug { command: Su { global_mnt: false } }
+[ 2026-04-03T00:14:15.776        0: 12945: 12945 I/KernelSU        ] ksud::cli: command: Install { magiskboot: Some("/data/app/~~FrD7FYU1_psBIxVrUG1LNA==/me.weishu.kernelsu-0uQqfqNwBAldvBNB0odgZw==/lib/arm64/libmagiskboot.so") }
+[ 2026-04-03T00:14:15.992    10383: 13016: 13016 I/KernelSU        ] ksud::cli: command: Debug { command: Su { global_mnt: false } }
+[ 2026-04-03T00:14:16.025    10383: 13038: 13038 I/KernelSU        ] ksud::cli: command: Debug { command: Su { global_mnt: true } }
+[ 2026-04-03T00:14:16.057        0: 13046: 13046 I/KernelSU        ] ksud::cli: command: Module { command: List }
+[ 2026-04-03T00:14:16.057        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisk_lsposed
+[ 2026-04-03T00:14:16.057        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisksu
+[ 2026-04-03T00:14:16.057        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/device_faker
+[ 2026-04-03T00:14:16.058        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/Automatic_brick_rescue
+[ 2026-04-03T00:14:16.058        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/libcxx_cache
+[ 2026-04-03T00:14:16.058        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/reqable-magisk
+[ 2026-04-03T00:14:16.058        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/tricky_store
+[ 2026-04-03T00:14:16.062        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/better_app_config
+[ 2026-04-03T00:14:16.062        0: 13046: 13046 I/KernelSU        ] ksud::module: path: /data/adb/modules/TA_enhanced
+[ 2026-04-03T00:14:16.156        0: 13087: 13087 I/KernelSU        ] ksud::cli: command: Module { command: List }
+[ 2026-04-03T00:14:16.159        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisk_lsposed
+[ 2026-04-03T00:14:16.159        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisksu
+[ 2026-04-03T00:14:16.159        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/device_faker
+[ 2026-04-03T00:14:16.159        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/Automatic_brick_rescue
+[ 2026-04-03T00:14:16.159        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/libcxx_cache
+[ 2026-04-03T00:14:16.159        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/reqable-magisk
+[ 2026-04-03T00:14:16.160        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/tricky_store
+[ 2026-04-03T00:14:16.160        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/better_app_config
+[ 2026-04-03T00:14:16.160        0: 13087: 13087 I/KernelSU        ] ksud::module: path: /data/adb/modules/TA_enhanced
+[ 2026-04-03T00:14:16.212        0: 13111: 13111 I/KernelSU        ] ksud::cli: command: Module { command: List }
+[ 2026-04-03T00:14:16.213        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisk_lsposed
+[ 2026-04-03T00:14:16.226        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisksu
+[ 2026-04-03T00:14:16.226        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/device_faker
+[ 2026-04-03T00:14:16.226        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/Automatic_brick_rescue
+[ 2026-04-03T00:14:16.227        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/libcxx_cache
+[ 2026-04-03T00:14:16.227        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/reqable-magisk
+[ 2026-04-03T00:14:16.227        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/tricky_store
+[ 2026-04-03T00:14:16.227        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/better_app_config
+[ 2026-04-03T00:14:16.227        0: 13111: 13111 I/KernelSU        ] ksud::module: path: /data/adb/modules/TA_enhanced
+[ 2026-04-03T00:14:16.256        0: 13138: 13138 I/KernelSU        ] ksud::cli: command: Feature { command: Check { id: "su_compat" } }
+[ 2026-04-03T00:14:16.257        0: 13138: 13138 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 2026-04-03T00:14:16.257        0: 13138: 13138 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 2026-04-03T00:14:16.286        0: 13162: 13162 I/KernelSU        ] ksud::cli: command: Feature { command: Get { id: "su_compat", config: true } }
+[ 2026-04-03T00:14:16.286        0: 13162: 13162 I/KernelSU        ] ksud::feature: Feature config not found, using defaults
+[ 2026-04-03T00:14:16.301        0: 13165: 13165 I/KernelSU        ] ksud::cli: command: Feature { command: Check { id: "kernel_umount" } }
+[ 2026-04-03T00:14:16.301        0: 13165: 13165 I/KernelSU        ] ksud::module: /data/adb/modules/device_faker is disabled, skip
+[ 2026-04-03T00:14:16.301        0: 13165: 13165 I/KernelSU        ] ksud::module: /data/adb/modules/libcxx_cache is disabled, skip
+[ 2026-04-03T00:14:20.186        0: 14882: 14882 I/KernelSU        ] ksud::cli: command: Module { command: List }
+[ 2026-04-03T00:14:20.186        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisk_lsposed
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisksu
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/device_faker
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/Automatic_brick_rescue
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/libcxx_cache
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/reqable-magisk
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/tricky_store
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/better_app_config
+[ 2026-04-03T00:14:20.187        0: 14882: 14882 I/KernelSU        ] ksud::module: path: /data/adb/modules/TA_enhanced
+[ 2026-04-03T00:14:20.208    10383: 14884: 14884 I/KernelSU        ] ksud::cli: command: Debug { command: Su { global_mnt: true } }
+[ 2026-04-03T00:14:20.320        0: 14921: 14921 I/KernelSU        ] ksud::cli: command: Module { command: Action { id: "zygisk_lsposed" } }
+[ 2026-04-03T00:14:20.320        0: 14921: 14921 I/KernelSU        ] ksud::module: exec /data/adb/modules/zygisk_lsposed/action.sh
+[ 2026-04-03T00:14:20.442    10383: 12870: 12916 I/KernelSU        ] Module runAction result: pj2@c01c6d2
+[ 2026-04-03T00:14:20.673     2000: 14988: 14988 I/LSPosed         ] Loaded manager, skipping next steps
+[ 2026-04-03T00:14:31.153        0: 17366: 17366 I/KernelSU        ] ksud::cli: command: Module { command: List }
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisk_lsposed
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/zygisksu
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/device_faker
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/Automatic_brick_rescue
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/libcxx_cache
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/reqable-magisk
+[ 2026-04-03T00:14:31.154        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/tricky_store
+[ 2026-04-03T00:14:31.155        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/better_app_config
+[ 2026-04-03T00:14:31.155        0: 17366: 17366 I/KernelSU        ] ksud::module: path: /data/adb/modules/TA_enhanced
+[ 2026-04-03T00:14:31.302     2000: 14988: 15043 E/LSPosedManager  ] loadRemoteVersion: api.github.com
+[ 2026-04-03T00:14:31.618     2000: 14988: 15052 E/LSPosedManager  ] Failed to load repo from https://modules.lsposed.org/
+[ 2026-04-03T00:14:36.638     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Received UPDATE_CONFIG in com.oplus.appplatform
+[ 2026-04-03T00:14:36.641     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Read pref for com.oplus.appplatform: false
+[ 2026-04-03T00:14:36.641     1000:  3838:  3838 I/LSPosed-Bridge  ] HideAny: Total views updated: 0
+[ 2026-04-03T00:14:42.128     2000: 14988: 15052 E/LSPosedManager  ] Failed to load repo from https://modules-edgeone.lsposed.org/
+[ 2026-04-03T00:15:02.553    10403: 18176: 18176 I/LSPosed-Bridge  ] HideAny: Read pref for com.netease.cloudmusic: true
+[ 2026-04-03T00:15:02.559    10403: 18176: 18176 I/LSPosed-Bridge  ] HideAny: Successfully registered receiver in com.netease.cloudmusic
+[ 2026-04-03T00:15:02.561    10403: 18176: 18176 I/LSPosed-Bridge  ] HideAny: Read pref for com.google.android.webview: false
+[ 2026-04-03T00:15:02.574    10403: 18176: 18176 I/LSPosed-Bridge  ] HideAny: Read pref for com.netease.cloudmusic: true
+[ 2026-04-03T00:15:02.576    10403: 18176: 18176 I/LSPosed-Bridge  ] HideAny: Read pref for com.google.android.webview: false
+[ 2026-04-03T00:16:03.808    10403: 20899: 20899 I/LSPosed-Bridge  ] HideAny: Read pref for com.netease.cloudmusic: true
+[ 2026-04-03T00:16:03.812    10403: 20899: 20899 I/LSPosed-Bridge  ] HideAny: Successfully registered receiver in com.netease.cloudmusic
+[ 2026-04-03T00:16:03.813    10403: 20899: 20899 I/LSPosed-Bridge  ] HideAny: Read pref for com.google.android.webview: false
+[ 2026-04-03T00:16:03.824    10403: 20899: 20899 I/LSPosed-Bridge  ] HideAny: Read pref for com.netease.cloudmusic: true
+[ 2026-04-03T00:16:03.825    10403: 20899: 20899 I/LSPosed-Bridge  ] HideAny: Read pref for com.google.android.webview: false
